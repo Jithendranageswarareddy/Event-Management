@@ -1,0 +1,37 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="44" fill="#11151D"/>
+  <circle cx="240" cy="140" r="180" fill="#CF2D2D" fill-opacity="0.24"/>
+  <circle cx="950" cy="120" r="170" fill="#F28C28" fill-opacity="0.16"/>
+  <circle cx="1000" cy="620" r="220" fill="#CF2D2D" fill-opacity="0.18"/>
+  <path d="M0 520C140 470 220 470 360 520C500 570 620 570 760 520C900 470 980 470 1200 530V800H0V520Z" fill="#171B24"/>
+  <path d="M0 560C130 520 220 520 355 560C500 602 620 602 760 560C905 517 1010 517 1200 572V800H0V560Z" fill="#1D2230"/>
+  <g opacity="0.95">
+    <ellipse cx="220" cy="415" rx="75" ry="180" fill="#F6D26D" fill-opacity="0.55"/>
+    <ellipse cx="520" cy="360" rx="90" ry="220" fill="#8FD3FF" fill-opacity="0.45"/>
+    <ellipse cx="820" cy="360" rx="78" ry="210" fill="#F28C28" fill-opacity="0.45"/>
+    <ellipse cx="1060" cy="420" rx="82" ry="190" fill="#FF5A5F" fill-opacity="0.42"/>
+  </g>
+  <g opacity="0.94">
+    <rect x="160" y="565" width="30" height="140" rx="15" fill="#F2F2F2"/>
+    <rect x="210" y="540" width="34" height="165" rx="17" fill="#E8E8E8"/>
+    <rect x="300" y="560" width="28" height="145" rx="14" fill="#F2F2F2"/>
+    <rect x="365" y="530" width="38" height="175" rx="19" fill="#E8E8E8"/>
+    <rect x="470" y="548" width="32" height="157" rx="16" fill="#F2F2F2"/>
+    <rect x="545" y="518" width="40" height="187" rx="20" fill="#E8E8E8"/>
+    <rect x="640" y="556" width="30" height="149" rx="15" fill="#F2F2F2"/>
+    <rect x="705" y="535" width="35" height="170" rx="17.5" fill="#E8E8E8"/>
+    <rect x="790" y="548" width="30" height="157" rx="15" fill="#F2F2F2"/>
+    <rect x="870" y="525" width="40" height="180" rx="20" fill="#E8E8E8"/>
+    <rect x="970" y="552" width="32" height="153" rx="16" fill="#F2F2F2"/>
+    <rect x="1040" y="540" width="34" height="165" rx="17" fill="#E8E8E8"/>
+  </g>
+  <g opacity="0.35" stroke="#FFFFFF">
+    <path d="M150 330C250 190 360 120 500 80" stroke-width="4" stroke-linecap="round"/>
+    <path d="M420 330C510 180 640 95 770 58" stroke-width="4" stroke-linecap="round"/>
+    <path d="M710 330C800 180 905 120 1040 75" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="92" y="132" fill="white" font-family="Inter, Arial, sans-serif" font-size="66" font-weight="800">Discover events</text>
+  <text x="92" y="194" fill="#F7D7D7" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="600">Live shows, festivals, and experiences near you</text>
+  <circle cx="1045" cy="188" r="42" fill="#FFFFFF" fill-opacity="0.14"/>
+  <circle cx="1045" cy="188" r="18" fill="#FFFFFF"/>
+</svg>
